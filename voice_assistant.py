@@ -67,7 +67,7 @@ def check_for_microphone():
         print(f"Error querying audio devices: {e}")
         return False
 
-model = vosk.Model(lang="en-us")
+model = vosk.Model(lang="en-in")
 recognizer = vosk.KaldiRecognizer(model, 16000)
 q = queue.Queue()
 
